@@ -1,0 +1,1 @@
+<img src="/react-102/public/animal.png" alt="Me" className="profile-img" />
